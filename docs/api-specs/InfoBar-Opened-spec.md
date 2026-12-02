@@ -133,8 +133,9 @@ The following cases should be covered by automated tests:
 - Setting `IsOpen` to `true` when the InfoBar is already open does not raise an
   additional `Opened` event.
 - Closing and reopening the InfoBar raises one new `Opened` event.
-- Setting `IsOpen` before the template is applied raises `Opened` once and does
-  not raise another event when the template is applied.
+- Setting `IsOpen` to `true` before the template is applied does not raise
+  `Opened` before `OnApplyTemplate`, and raises `Opened` once after the
+  template is applied and the open visual state is established.
 
 ## Alternatives considered
 
